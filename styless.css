@@ -4,6 +4,11 @@
 body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
+  background-image: url('images/mybackground.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
 }
 
 /* Make all headings bold */
